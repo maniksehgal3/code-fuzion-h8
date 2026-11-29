@@ -1,0 +1,25 @@
+{
+  "ledgerId": "lpu-demo-1",
+  "keys": [
+    {
+      "keyId": "f10959754a7bb007",
+      "role": "publisher",
+      "publicKey": "8ba05dd10764f93ac86ff6d8c61da8d2535ef59f70bd8ca5638af2e49371c582"
+    },
+    {
+      "keyId": "f938913dd1ff414b",
+      "role": "approverA",
+      "publicKey": "a7d1f66ac97647c538d812b712ac4388cc2b7f08b416f24d13c437b497c4561b"
+    },
+    {
+      "keyId": "e5a62e43fe9737f6",
+      "role": "approverB",
+      "publicKey": "f071e4d5c10672ccb02d4976a18c53792b5702470a64fe3d6edb9dd9c432e57f"
+    },
+    {
+      "keyId": "66368dca6596f1f0",
+      "role": "registry",
+      "publicKey": "d363cc29ca6c8f7f30a3d6222b3a3f9f7b6ce79749066ae3efb58d6d4e65eb01"
+    }
+  ]
+}
