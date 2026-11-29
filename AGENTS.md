@@ -11,7 +11,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 Stack: Next.js App Router, TypeScript, pg with parameterised SQL, @noble/ed25519 3.x.
 One task at a time. Show a plan and file list before editing.
-Never invent crypto. Use only lib/canonical, lib/crypto, lib/ledger, lib/audit.
+Never invent crypto. Use only lib/canonical, lib/crypto, lib/payload, lib/ledger, lib/audit.
 Never UPDATE or DELETE ledger_entries in app code.
 Public keys come only from trusted-keys.json. Never print or commit secrets.
 Never read, print or edit .env.local or anything in keys/.
