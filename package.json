@@ -9,7 +9,9 @@
     "lint": "eslint",
     "test": "vitest run",
     "keys": "tsx scripts/generate-keys.ts",
-    "migrate": "tsx --env-file=.env.local scripts/migrate.ts"
+    "migrate": "tsx --env-file=.env.local scripts/migrate.ts",
+    "seed": "tsx --env-file=.env.local scripts/seed-demo.ts",
+    "check": "tsx --env-file=.env.local scripts/check-chain.ts"
   },
   "dependencies": {
     "@noble/ed25519": "^3.2.0",
